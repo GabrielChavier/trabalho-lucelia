@@ -1,0 +1,128 @@
+/* Reset básico e definição global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Container principal cobrindo toda a tela com gradiente */
+.login-container {
+  background: linear-gradient(to bottom right, #29c7c5, #168f8e);
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+/* Caixa do login */
+.login-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px 40px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 400px;
+  margin: 40px auto 20px auto;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.checkbox{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+/* Título */
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-box input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Opções abaixo dos campos */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  color: rgb(0, 0, 0);
+}
+
+.options a {
+  color: #000000;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Botão de login */
+.login-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #f4a261;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Mensagem de sucesso */
+.mensagem-sucesso {
+  margin-top: 15px;
+  text-align: center;
+  color: #dff0d8;
+  font-weight: bold;
+}
+
+/* Texto de cadastro */
+.signup {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+.signup a {
+  color: #cceeee;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Imagem ao lado */
+.pets-image {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 40px auto;
+}
+
+.pets-image img {
+  width: 400px;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Responsividade básica */
+@media (max-width: 768px) {
+  .login-box {
+    margin: 20px 10px;
+    padding: 20px;
+    max-width: 90%;
+  }
+
+  .pets-image img {
+    max-width: 80vw;
+  }
+}
